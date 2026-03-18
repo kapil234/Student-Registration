@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Student Registration System</h1>
+        <p>Manage student records easily</p>
+    </header>
+
+    <!-- FORM -->
+    <form id="studentForm">
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="studentId" placeholder="Student ID">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="contact" placeholder="Contact Number">
+
+        <button type="submit">Add Student</button>
+    </form>
+
+    <!-- TABLE -->
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>ID</th>
+                    <th>Email</th>
+                    <th>Contact</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentList"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
